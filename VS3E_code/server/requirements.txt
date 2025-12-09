@@ -1,0 +1,6 @@
+Flask==2.3.0
+py_ecc==6.0.0
+sympy==1.12
+pycryptodome==3.19.0
+
+
